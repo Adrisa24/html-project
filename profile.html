@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile | CampusRide</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.profile-box{background:white;padding:22px;margin:20px;border-radius:12px;box-shadow:0 3px 12px #ddd;}
+.profile-box h3{color:#172338;border-bottom:1px solid #ddd;padding-bottom:12px;}
+.profile-box p{margin:15px 0 7px;color:#444;}
+.profile-box input,.profile-box select{width:100%;padding:11px;border:1px solid #ddd;border-radius:6px;font-size:14px;box-sizing:border-box;}
+.save-btn{background:#ed7d22;color:white;border:0;padding:12px 22px;border-radius:7px;cursor:pointer;font-weight:bold;margin-top:15px;}
+#message{color:green;font-weight:bold;}
+</style>
+</head>
+<body>
+<div class="app-layout">
+<aside class="sidebar">
+<a class="brand" href="dashboard.html">
+<img src="https://www.lpu.in/lpu-assets/images/media-kit/lpu-logo.jpg" alt="LPU">
+<span><b>CAMPUSRIDE</b><small>Transport Portal</small></span>
+</a>
+<div class="menu-title">STUDENT MENU</div>
+<nav class="nav">
+<a href="dashboard.html">Dashboard</a>
+<a href="routes.html">Bus Routes</a>
+<a href="timings.html">Bus Timings</a>
+<a href="tracker.html">GPS Tracker</a>
+<a href="search.html">Search Shuttle</a>
+<a class="active" href="profile.html">My Profile</a>
+</nav>
+<button class="logout" id="logoutBtn">↪ Log out</button>
+</aside>
+<main class="main">
+<header class="campus-banner">
+<img src="assets/lpu-bus-fleet.jpeg" alt="LPU bus fleet">
+<div><strong>LOVELY PROFESSIONAL UNIVERSITY</strong><span>LPU Transport Facilities | Campus Bus Services</span></div>
+</header>
+<header class="topbar"><div><b>Student</b><br><small>Student Profile</small></div></header>
+<section class="content">
+<div class="intro"><div><h2>My Profile</h2><p>Manage your student and transport information.</p></div></div>
+<form id="profileForm">
+<div class="profile-box">
+<h3>Student Information</h3>
+<p><b>Student Name</b></p>
+<input type="text" id="studentName" placeholder="Enter your full name" required>
+<p><b>Registration Number</b></p>
+<input type="text" id="regNo" placeholder="Enter registration number" required>
+<p><b>Programme</b></p>
+<input type="text" id="programme" placeholder="Enter your programme">
+<p><b>Department</b></p>
+<input type="text" id="department" placeholder="Enter your department">
+<p><b>Academic Year</b></p>
+<select id="academicYear" required>
+<option value="">Select Academic Year</option>
+<option>1st Year</option><option>2nd Year</option>
+<option>3rd Year</option><option>4th Year</option>
+</select>
+</div>
+<div class="profile-box">
+<h3>My Transport Details</h3>
+<p><b>Bus Route</b></p>
+<select id="busRoute">
+<option value="">Select Bus Route</option>
+<option>Amritsar Corridor</option><option>Ludhiana - Agar Nagar</option>
+<option>Ludhiana - Bus Stand</option><option>Hoshiarpur Corridor</option>
+<option>Adampur Corridor</option><option>Mukerian Corridor</option>
+<option>Kapurthala Corridor</option><option>Jalandhar - Wadala Chowk</option>
+<option>Jalandhar - Milap Chowk</option><option>Jalandhar - Urban Estate</option>
+<option>Jalandhar - Maqsudan</option><option>Nawanshahr Corridor</option>
+</select>
+<p><b>Pickup Point</b></p>
+<input type="text" id="pickupPoint" placeholder="Enter your pickup point">
+<p><b>Destination</b></p>
+<input type="text" value="LPU Campus" readonly>
+<p><b>Bus Number</b></p>
+<input type="text" placeholder="Not assigned" readonly>
+<button class="save-btn" type="submit">Save Profile</button>
+<p id="message"></p>
+</div>
+</form>
+</section>
+<footer class="footer">CampusRide</footer>
+</main>
+</div>
+<script src="script.js"></script>
+<script>
+document.getElementById("profileForm").onsubmit=function(event){
+  event.preventDefault();
+var name=document.getElementById("studentName").value;
+var reg=document.getElementById("regNo").value;
+var programme=document.getElementById("programme").value;
+var department=document.getElementById("department").value;
+var year=document.getElementById("academicYear").value;
+var route=document.getElementById("busRoute").value;
+var pickup=document.getElementById("pickupPoint").value;
+document.getElementById("message").innerHTML="Profile saved successfully!";
+document.getElementById("topReg").innerHTML=reg;
+};
+</script>
+</body>
+</html>

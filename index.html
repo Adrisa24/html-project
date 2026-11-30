@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusRide | Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+
+    <header class="login-head">
+        <img src="https://www.lpu.in/lpu-assets/images/media-kit/lpu-logo.jpg" alt="LPU logo">
+        <b>LOVELY PROFESSIONAL UNIVERSITY</b>
+        <span>CampusRide • Student Transport Portal</span>
+    </header>
+
+    <main class="login-box">
+        <h1>Welcome to CampusRide</h1>
+
+        <form id="loginForm">
+            <label for="registration">Registration Number</label>
+            <input
+                id="registration"
+                type="text"
+                placeholder="Enter Registration Number"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                id="password"
+                type="password"
+                placeholder="Enter password(7 characters)"
+                pattern="[A-Za-z]{5}[0-9]{2}"
+                maxlength="7"
+                minlength="7"
+                title="Enter 5 letters followed by 2 numbers"
+                required
+            >
+
+            <button class="btn" type="submit">Sign in →</button>
+        </form>
+
+        <p class="note">
+            <a href="https://ums.lpu.in/" target="_blank">
+                Visit official LPU UMS ↗
+            </a>
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

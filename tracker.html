@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPS Tracker | CampusRide</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<style>
+#map {
+    width: 100%;
+    height: 450px;
+    min-height: 350px;
+    border-radius: 12px;
+}
+.leaflet-control-attribution {
+    display: none !important;
+}
+.bus-marker {
+    font-size: 27px;
+    background: transparent;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+<div class="app-layout">
+
+<aside class="sidebar">
+<a class="brand" href="dashboard.html">
+<img src="https://www.lpu.in/lpu-assets/images/media-kit/lpu-logo.jpg" alt="LPU">
+<span><b>CAMPUSRIDE</b><small>Transport Portal</small></span>
+</a>
+
+<div class="menu-title">STUDENT MENU</div>
+
+<nav class="nav">
+<a href="dashboard.html">Dashboard</a>
+<a href="routes.html">Bus Routes</a>
+<a href="timings.html">Bus Timings</a>
+<a class="active" href="tracker.html">GPS Tracker</a>
+<a href="search.html">Search Shuttle</a>
+<a href="profile.html">My Profile</a>
+</nav>
+
+<button class="logout" id="logoutBtn">↪ Log out</button>
+</aside>
+
+<main class="main">
+
+<header class="campus-banner">
+<img src="assets/lpu-bus-fleet.jpeg" alt="LPU bus fleet">
+<div>
+<strong>LOVELY PROFESSIONAL UNIVERSITY</strong>
+<span>LPU Transport Facilities | Campus Bus Services</span>
+</div>
+</header>
+
+<header class="topbar">
+<div>
+<b id="topReg">Student</b><br>
+<small>Student Profile</small>
+</div>
+</header>
+
+<section class="content">
+
+<div class="intro">
+<div>
+<h2>Campus Shuttle Tracker</h2>
+<p>Interactive map shuttle marker.</p>
+</div>
+</div>
+
+<div class="panel">
+<div id="map"></div>
+<p id="busStatus" style="margin-top:12px;font-weight:bold">
+Sample shuttle location
+</p>
+</div>
+
+</section>
+
+<footer class="footer">CampusRide</footer>
+
+</main>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    var mapElement = document.getElementById("map");
+
+    if (!mapElement || typeof L === "undefined") return;
+
+    var locations = [
+        [31.2520, 75.7033],
+        [31.2530, 75.7060],
+        [31.2550, 75.7090],
+        [31.2570, 75.7120],
+        [31.2590, 75.7150],
+        [31.2570, 75.7120]
+    ];
+
+    var map = L.map("map", {
+        attributionControl: false
+    }).setView(locations[0], 14);
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png")
+        .addTo(map);
+
+    var busIcon = L.divIcon({
+        html: "🚌",
+        className: "bus-marker",
+        iconSize: [35, 35],
+        iconAnchor: [17, 17]
+    });
+
+    var marker = L.marker(locations[0], {
+        icon: busIcon
+    }).addTo(map);
+
+    marker.bindPopup("<b>CampusRide Shuttle</b><br>Sample bus location");
+
+    var status = document.getElementById("busStatus");
+    var index = 0;
+
+    setInterval(function() {
+        index = (index + 1) % locations.length;
+        marker.setLatLng(locations[index]);
+        map.panTo(locations[index]);
+
+        if (status) {
+            status.textContent = "Shuttle tracking active | Location updated";
+        }
+    }, 3000);
+
+    setTimeout(function() {
+        map.invalidateSize();
+    }, 500);
+
+});
+</script>
+
+</body>
+</html>

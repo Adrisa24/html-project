@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bus Routes | CampusRide</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.route-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.route-card {
+    background: #fff;
+    border: 1px solid #e5e9f0;
+    border-radius: 12px;
+    padding: 20px;
+}
+.route-card h3 {
+    color: #172338;
+    margin: 0 0 12px;
+}
+.route-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 7px 0;
+}
+.route-category {
+    display: inline-block;
+    background: #fff0e3;
+    color: #c65b12;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.route-card strong {
+    color: #202b3c;
+}
+@media(max-width:750px) {
+    .route-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+<div class="app-layout">
+<aside class="sidebar">
+<a class="brand" href="dashboard.html">
+<img src="https://www.lpu.in/lpu-assets/images/media-kit/lpu-logo.jpg" alt="LPU">
+<span><b>CAMPUSRIDE</b><small>Transport Portal</small></span>
+</a>
+<div class="menu-title">STUDENT MENU</div>
+<nav class="nav">
+<a href="dashboard.html">Dashboard</a>
+<a class="active" href="routes.html">Bus Routes</a>
+<a href="timings.html">Bus Timings</a>
+<a href="tracker.html">GPS Tracker</a>
+<a href="search.html">Search Shuttle</a>
+<a href="profile.html">My Profile</a>
+</nav>
+<button class="logout" id="logoutBtn">↪ Log out</button>
+</aside>
+
+<main class="main">
+
+<header class="campus-banner">
+<img src="assets/lpu-bus-fleet.jpeg" alt="LPU bus fleet">
+<div>
+<strong>LOVELY PROFESSIONAL UNIVERSITY</strong>
+<span>LPU Transport Facilities | Campus Bus Services</span>
+</div>
+</header>
+<header class="topbar">
+<div>
+<b id="topReg">Student</b><br>
+<small>Student Profile</small>
+</div>
+</header>
+
+<section class="content">
+<div class="intro">
+<div>
+<h2>Bus Routes</h2>
+<p>Browse the available route corridors and pickup points.</p>
+</div>
+</div>
+
+<div class="route-grid">
+
+<div class="route-card">
+<span class="route-category">Amritsar</span>
+<h3>Amritsar Corridor</h3>
+<p><strong>Origin:</strong> Amritsar</p>
+<p><strong>Destination:</strong> LPU Campus</p>
+<p><strong>Pickup Points:</strong> Kot Khalsa GNDU, Railway Station, Amritsar Bus Stand, Dental College, Golden Gate, Jandiyala, Tangra, Khalchiyan, Raiya, Beas, Dhilwan, Subanpur, Dayalpur, Kartarpur, Bidhipur Phatak, Toor Enclave, Verka Milk Point, Maqsudan Bypass</p>
+</div>
+
+<div class="route-card">
+<span class="route-category">Ludhiana</span>
+<h3>Ludhiana - Agar Nagar</h3>
+<p><strong>Origin:</strong> Agar Nagar, Ludhiana</p>
+<p><strong>Destination:</strong> LPU Campus</p>
+<p><strong>Pickup Points:</strong> Agar Nagar Chowk, Milk Point, University (PAU), Aarti Chowk, Bhai Wala Chowk, Bharat Nagar, Jagraon Pul, Jalandhar Bypass</p>
+</div>
+
+<div class="route-card">
+<span class="route-category">Ludhiana</span>
+<h3>Ludhiana - Bus Stand</h3>
+<p><strong>Origin:</strong> Ludhiana Bus Stand</p>
+<p><strong>Destination:</strong> LPU Campus</p>
+<p><strong>Pickup Points:</strong> Ludhiana Bus Stand, Preet Palace, Gill Chowk, Partap Chowk, Samrala Chowk, Basti Chowk, Shiv Puri Chowk, Ladowal, Phillaur Bus Stand, Khaira, Goraya Bus Stand, Chachri Village, Phagwara Bus Stand</p>
+</div>
+
+<div class="route-card">
+<span class="route-category">Hoshiarpur</span>
+<h3>Hoshiarpur Corridor</h3>
+<p><strong>Origin:</strong> Hoshiarpur</p>
+<p><strong>Destination:</strong> LPU Campus</p>
+<p><strong>Pickup Points:</strong> Malpur Adda, Session Chowk, Govt College, Hoshiarpur Bus Stand, Prabhat Chowk, I.T.I College, Piplan Walan, Hoshiarpur Bypass, Mundiyalan, Kathar</p>
+</div>
+
+<div class="route-card">
+<span class="route-category">Jalandhar</span>
+<h3>Jalandhar - Wadala Chowk</h3>
+<p><strong>Origin:</strong> Wadala Chowk, Jalandhar</p>
+<p><strong>Destination:</strong> LPU Campus</p>
+<p><strong>Pickup Points:</strong> Wadala Chowk, Buttamandi Chowk, Ravidas Chowk, Manbro, Model Town Gurdwara, Milkbar Chowk, Guru Nanak Mission Chowk, Apeejay School, B.M.C Chowk, B.S.F Chowk, PAP Chowk</p>
+</div>
+</div>
+</section>
+<footer class="footer">
+CampusRide </footer>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

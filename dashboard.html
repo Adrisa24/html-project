@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | CampusRide</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+<aside class="sidebar">
+<a class="brand" href="dashboard.html">
+<img src="https://www.lpu.in/lpu-assets/images/media-kit/lpu-logo.jpg" alt="LPU">
+<span><b>CAMPUSRIDE</b><small>Transport Portal</small></span>
+</a>
+<div class="menu-title">STUDENT MENU</div>
+<nav class="nav">
+<a class="active" href="dashboard.html">Dashboard</a>
+<a href="routes.html">Bus Routes</a>
+<a href="timings.html">Bus Timings</a>
+<a href="tracker.html">GPS Tracker</a>
+<a href="search.html">Search Shuttle</a>
+<a href="profile.html">My Profile</a>
+</nav>
+<button class="logout" id="logoutBtn">↪ Log out</button>
+</aside>
+<main class="main">
+<header class="campus-banner">
+<img src="assets/lpu-bus-fleet.jpeg" alt="LPU bus fleet">
+<div><strong>LOVELY PROFESSIONAL UNIVERSITY</strong><span>LPU Transport Facilities | Campus Bus Services</span></div>
+</header>
+<header class="topbar">
+<div><b id="topReg">Student</b><br><small>Student Profile</small></div>
+</header>
+<section class="content">
+<div class="intro">
+<div><h2>Dashboard</h2><p>Explore transport routes and student travel tools.</p></div>
+
+</div>
+<section class="welcome">
+<div>
+<span>YOUR CAMPUS TRANSPORT HUB</span>
+<h2>Welcome back!</h2>
+<p>Find pickup points, check transport information and explore the shuttle tracker in one place.</p>
+<a class="btn" href="routes.html">Explore routes →</a>
+</div>
+<div class="bus-emoji">🚌</div>
+</section>
+<div class="stats">
+<article class="card"><small>Listed route corridors</small><strong id="routeCount">5</strong></article>
+<article class="card"><small>Features</small><strong>5</strong></article>
+<article class="card"><small>Account</small><strong>Student</strong></article>
+</div>
+<div class="grid two">
+<section class="panel quick">
+<h3>Quick access</h3>
+<a href="routes.html">⌁ Bus routes<small>Pickup points and corridor details</small></a>
+<a href="timings.html">◷ Bus timings<small>Schedule information</small></a>
+<a href="tracker.html">⌖ GPS tracker<small>Map demonstration</small></a>
+<a href="search.html">⌕ Search shuttle<small>Search by city or stop</small></a>
+</section>
+</div>
+</section>
+<footer class="footer">CampusRide </footer>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

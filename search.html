@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Shuttle | CampusRide</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+<aside class="sidebar">
+<a class="brand" href="dashboard.html">
+<img src="https://www.lpu.in/lpu-assets/images/media-kit/lpu-logo.jpg" alt="LPU">
+<span><b>CAMPUSRIDE</b><small>Transport Portal</small></span>
+</a>
+<div class="menu-title">STUDENT MENU</div>
+<nav class="nav">
+<a href="dashboard.html">Dashboard</a>
+<a href="routes.html">Bus Routes</a>
+<a href="timings.html">Bus Timings</a>
+<a href="tracker.html">GPS Tracker</a>
+<a class="active" href="search.html">Search Shuttle</a>
+<a href="profile.html">My Profile</a>
+</nav>
+<button class="logout" id="logoutBtn">↪ Log out</button>
+</aside>
+<main class="main">
+<header class="campus-banner">
+<img src="assets/lpu-bus-fleet.jpeg" alt="LPU bus fleet">
+<div><strong>LOVELY PROFESSIONAL UNIVERSITY</strong><span>LPU Transport Facilities | Campus Bus Services</span></div>
+</header>
+<header class="topbar">
+<div><b id="topReg">Student</b><br><small>Student Profile</small></div>
+</header>
+<section class="content">
+<div class="intro">
+<div><h2>Find a Shuttle</h2><p>Search by city, route name or pickup point.</p></div>
+
+</div>
+<div class="panel">
+<label for="routeSearch">Search transport route</label>
+<div class="search-row">
+<input id="routeSearch" placeholder="Example: Jalandhar, Phagwara, Bus Stand">
+<button class="btn" id="searchButton">Search</button>
+</div>
+</div>
+<div id="searchResults" style="margin-top:16px"></div>
+</section>
+<footer class="footer">CampusRide </footer>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

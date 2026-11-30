@@ -1,0 +1,97 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--orange:#ed7d22;--navy:#172338;--muted:#68778b}
+body{font-family:Arial,sans-serif;background:#f3f5f8;color:#202b3c;line-height:1.5}
+a{text-decoration:none;color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.login-page{min-height:100vh;background:linear-gradient(90deg,#101d33dd,#101d3377),url('https://www.lpu.in/lpu-assets/images/media-kit/LPU-campus-1-s.jpg') center/cover fixed;display:flex;align-items:center;justify-content:center;padding:30px}
+.login-head{position:absolute;top:22px;left:5%;right:5%;display:flex;align-items:center;gap:15px;color:white}
+.login-head img{width:75px;height:60px;object-fit:contain}
+.login-head span{margin-left:auto;display:inline-block;white-space:nowrap;animation:campusMove 6s ease-in-out infinite alternate}
+@keyframes campusMove{from{transform:translateX(-200px)}to{transform:translateX(0)}}
+.login-box{width:min(430px,100%);background:white;padding:32px;border-radius:16px;box-shadow:0 15px 45px #0004}
+.login-box h1{font-size:28px;margin-bottom:5px}
+.login-box p{color:var(--muted);margin-bottom:20px}
+label{display:block;font-weight:bold;font-size:14px;margin:14px 0 6px}
+input,select{width:100%;padding:12px;border:1px solid #d5dce5;border-radius:8px;background:white}
+.btn{display:inline-block;border:0;border-radius:8px;background:var(--orange);color:white;padding:12px 18px;font-weight:bold}
+.login-box .btn{width:100%;margin-top:18px}
+.note{font-size:12px;color:var(--muted);margin-top:15px}
+.app-layout{display:flex;min-height:100vh}
+.sidebar{width:245px;background:var(--navy);color:white;padding:22px 16px;display:flex;flex-direction:column;flex-shrink:0}
+.brand{display:flex;align-items:center;gap:10px;padding:8px 6px 28px}
+.brand img{width:45px;height:42px;object-fit:contain;background:white;border-radius:6px}
+.brand b{display:block;letter-spacing:1px}
+.brand small{color:#bdc8d8}
+.menu-title{font-size:11px;color:#aeb9c9;letter-spacing:1px;padding:8px}
+.nav a{display:block;padding:12px;border-radius:8px;margin:4px 0;color:#e9edf4}
+.nav a:hover,.nav a.active{background:#34445e}
+.logout{margin-top:auto;background:#34445e;color:white;border:0;padding:12px;border-radius:8px}
+.main{flex:1;min-width:0}
+.campus-banner{height:145px;position:relative;background:#26354c;overflow:hidden}
+.campus-banner img{width:100%;height:100%;object-fit:cover;opacity:.65}
+.campus-banner div{position:absolute;left:28px;bottom:20px;color:white}
+.campus-banner strong{font-size:20px;display:block}
+.topbar{background:white;padding:18px 28px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e6eaf0}
+.topbar h1{font-size:24px}
+.topbar small{color:var(--muted)}
+.content{padding:26px;max-width:1200px;margin:auto}
+.intro{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:20px}
+.intro p,.muted{color:var(--muted)}
+.chip{background:#fff0e3;color:#a94f0c;padding:7px 11px;border-radius:20px;font-size:12px;font-weight:bold}
+.welcome{background:linear-gradient(120deg,#172338,#344e70);color:white;border-radius:14px;padding:28px;display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.welcome h2{font-size:28px;margin:8px 0}
+.welcome p{max-width:600px;color:#e1e7ef;margin-bottom:16px}
+.bus-emoji{font-size:64px}
+.stats,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0}
+.card,.panel{background:white;border:1px solid #e5c6aa;border-radius:16px;padding:25px;box-shadow:0 6px 20px rgba(23,35,56,.07)}
+.card strong{font-size:27px;display:block;color:#d96512}
+.card small{color:#64748b;font-size:14px}
+.stats .card{background:linear-gradient(135deg,#fff,#fff1e3);border:1px solid #f3c69f;border-top:4px solid var(--orange)}
+.grid.two{grid-template-columns:1fr}
+.panel h3{color:var(--navy);font-size:22px;padding-bottom:12px;border-bottom:2px solid #f3a15e;margin-bottom:16px}
+.quick a{display:block;position:relative;width:100%;box-sizing:border-box;padding:17px 18px;margin:12px 0;background:#fff7ef;border:1px solid #f3d3b6;border-left:4px solid var(--orange);border-radius:11px;color:#000;font-size:17px;font-weight:600;line-height:1.5;overflow-wrap:break-word}
+.quick a small{display:block;margin-top:6px;color:#000;font-size:13px;font-weight:400}
+.quick a:hover{background:#ffead7;border-color:var(--orange);transform:translateX(5px)}
+.panel.quick{min-width:0;overflow:hidden}
+.notice-panel{background:linear-gradient(135deg,#fff,#fff5e9);border-top:4px solid var(--orange)}
+.notice-panel p{color:#53657b;font-size:16px;line-height:1.8;margin-bottom:15px}
+.notice-panel a{display:inline-block;color:white;background:var(--orange);padding:11px 16px;margin-top:10px;border-radius:8px;font-weight:600}
+.notice-panel a:hover{background:#c65b12}
+.route-card{background:white;border:1px solid #e4e9ef;border-radius:12px;padding:18px;margin:12px 0}
+.route-card h3{margin-bottom:5px}
+.route-card p{color:var(--muted);margin:6px 0}
+.tag{display:inline-block;background:#edf3fb;color:#245184;padding:5px 9px;border-radius:20px;font-size:12px}
+table{width:100%;border-collapse:collapse;background:white;border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:13px;border-bottom:1px solid #e8ecf1}
+th{background:#edf1f6}
+.search-row{display:flex;gap:10px}
+.search-row input{flex:1}
+#map{height:480px;border-radius:12px;border:1px solid #dce2e9;z-index:1}
+.profile-line{padding:14px 0;border-bottom:1px solid #e8ecf1}
+.profile-line b{display:block;font-size:12px;color:var(--muted);margin-bottom:3px}
+.footer{text-align:center;padding:20px;color:var(--muted);font-size:12px}
+@media(max-width:800px){
+.app-layout{display:block}
+.sidebar{width:100%;padding:12px}
+.brand{padding:4px 6px 12px}
+.nav{display:grid;grid-template-columns:repeat(2,1fr)}
+.logout{margin-top:10px}
+.campus-banner{height:110px}
+.topbar{padding:15px}
+.content{padding:16px}
+.stats,.grid,.grid.two{grid-template-columns:1fr 1fr}
+.intro{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:500px){
+.stats,.grid,.grid.two{grid-template-columns:1fr}
+.login-head span{display:none}
+.login-box{padding:24px}
+.welcome{padding:20px}
+.bus-emoji{font-size:42px}
+.search-row{flex-direction:column}
+.panel{padding:19px}
+}
+.content .intro h2,.content .intro p,.content .stats .card,.content .stats .card small,.content .stats .card strong,.content .panel h3,.content .panel a,.content .panel a small,.content .panel p{color:#000}
+.content .welcome,.content .welcome h2,.content .welcome p,.content .welcome span{color:white}
+.content .panel.quick a,.content .panel.quick a:link,.content .panel.quick a:visited,.content .panel.quick a:hover,.content .panel.quick a:active,.content .panel.quick a small{color:#000}
